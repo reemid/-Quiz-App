@@ -1,0 +1,18 @@
+{
+  "name": "Quiz App - تطبيق الاختبارات",
+  "short_name": "Quiz App",
+  "description": "تطبيق اختبارات تفاعلي مع أنيميشن 3D/4D",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+

@@ -1,0 +1,89 @@
+{
+  "app": {
+    "title": "Quiz App ❓",
+    "subtitle": "اختبر معلوماتك مع أسئلة عشوائية من مختلف التخصصات"
+  },
+  "home": {
+    "title": "إعدادات الاختبار",
+    "category": "التخصص",
+    "difficulty": "مستوى الصعوبة",
+    "questionCount": "عدد الأسئلة",
+    "startQuiz": "ابدأ الاختبار",
+    "loading": "جاري التحميل...",
+    "createCustom": "إنشاء اختبار مخصص",
+    "myQuizzes": "اختباراتي",
+    "easy": "سهل",
+    "medium": "متوسط",
+    "hard": "صعب"
+  },
+  "quiz": {
+    "question": "سؤال",
+    "of": "من",
+    "next": "التالي",
+    "finish": "إنهاء الاختبار",
+    "timeUp": "انتهى الوقت!",
+    "selectAnswer": "اختر إجابة"
+  },
+  "results": {
+    "title": "النتائج النفائية",
+    "thanks": "شكراً لحل الاختبار!",
+    "completed": "تم إكمال الاختبار بنجاح!",
+    "score": "النتيجة",
+    "percentage": "النسبة المئوية",
+    "correct": "الإجابات الصحيحة",
+    "wrong": "الإجابات الخاطئة",
+    "timeSpent": "الوقت المستغرق",
+    "home": "الصفحة الرئيسية",
+    "retry": "إعادة المحاولة",
+    "newQuiz": "اختبار جديد",
+    "share": "مشاركة",
+    "shareCopied": "تم نسخ النتيجة!",
+    "excellent": "ممتاز",
+    "veryGood": "جيد جداً",
+    "good": "جيد",
+    "needsImprovement": "يحتاج تحسين"
+  },
+  "createQuiz": {
+    "title": "إنشاء اختبار مخصص",
+    "back": "العودة",
+    "quizTitle": "عنوان الاختبار",
+    "quizTitlePlaceholder": "مثال: اختبار في الرياضيات",
+    "question": "سؤال",
+    "questionPlaceholder": "اكتب السؤال هنا...",
+    "correctAnswer": "الإجابة الصحيحة",
+    "incorrectAnswers": "الإجابات الخاطئة",
+    "incorrectPlaceholder": "إجابة خاطئة",
+    "addQuestion": "إضافة سؤال",
+    "saveQuiz": "حفظ الاختبار",
+    "delete": "حذف",
+    "saved": "تم حفظ الاختبار! تم نسخ رابط المشاركة.",
+    "titleRequired": "يرجى إدخال عنوان للاختبار",
+    "questionRequired": "يرجى إضافة سؤال واحد على الأقل"
+  },
+  "myQuizzes": {
+    "title": "اختباراتي",
+    "subtitle": "إدارة الاختبارات المخصصة التي أنشأتها",
+    "back": "العودة",
+    "noQuizzes": "لا توجد اختبارات مخصصة بعد",
+    "createNew": "إنشاء اختبار جديد",
+    "questions": "سؤال",
+    "createdAt": "أنشئ في",
+    "copyLink": "نسخ الرابط",
+    "openQuiz": "فتح الاختبار",
+    "delete": "حذف",
+    "deleteConfirm": "هل أنت متأكد من حذف هذا الاختبار؟",
+    "linkCopied": "تم نسخ الرابط!"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "tryAgain": "حاول مرة أخرى",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "close": "إغلاق"
+  }
+}
+
+

@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Theme Styles */
+[data-theme='ocean'] .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(207 250 254), rgb(219 234 254), rgb(204 251 241));
+}
+
+[data-theme='ocean'].dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(8 47 73), rgb(30 58 138), rgb(20 95 70));
+}
+
+[data-theme='forest'] .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(240 253 244), rgb(209 250 229), rgb(217 249 157));
+}
+
+[data-theme='forest'].dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(20 83 45), rgb(6 78 59), rgb(54 83 20));
+}
+
+[data-theme='space'] .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(30 27 75), rgb(88 28 135), rgb(157 23 77));
+}
+
+[data-theme='space'].dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(15 23 42), rgb(30 27 75), rgb(88 28 135));
+}
+
+[data-theme='neon'] .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(131 24 67), rgb(88 28 135), rgb(14 116 144));
+}
+
+[data-theme='neon'].dark .bg-gradient-to-br {
+  background: linear-gradient(to bottom right, rgb(88 28 135), rgb(131 24 67), rgb(14 116 144));
+}

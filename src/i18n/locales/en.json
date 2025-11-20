@@ -1,0 +1,89 @@
+{
+  "app": {
+    "title": "Quiz App ❓",
+    "subtitle": "Test your knowledge with random questions from various topics"
+  },
+  "home": {
+    "title": "Quiz Settings",
+    "category": "Category",
+    "difficulty": "Difficulty Level",
+    "questionCount": "Number of Questions",
+    "startQuiz": "Start Quiz",
+    "loading": "Loading...",
+    "createCustom": "Create Custom Quiz",
+    "myQuizzes": "My Quizzes",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "quiz": {
+    "question": "Question",
+    "of": "of",
+    "next": "Next",
+    "finish": "Finish Quiz",
+    "timeUp": "Time's Up!",
+    "selectAnswer": "Select an answer"
+  },
+  "results": {
+    "title": "Final Results",
+    "thanks": "Thanks for taking the quiz!",
+    "completed": "Quiz completed successfully!",
+    "score": "Score",
+    "percentage": "Percentage",
+    "correct": "Correct Answers",
+    "wrong": "Wrong Answers",
+    "timeSpent": "Time Spent",
+    "home": "Home",
+    "retry": "Retry",
+    "newQuiz": "New Quiz",
+    "share": "Share",
+    "shareCopied": "Result copied!",
+    "excellent": "Excellent",
+    "veryGood": "Very Good",
+    "good": "Good",
+    "needsImprovement": "Needs Improvement"
+  },
+  "createQuiz": {
+    "title": "Create Custom Quiz",
+    "back": "Back",
+    "quizTitle": "Quiz Title",
+    "quizTitlePlaceholder": "e.g., Math Quiz",
+    "question": "Question",
+    "questionPlaceholder": "Enter your question here...",
+    "correctAnswer": "Correct Answer",
+    "incorrectAnswers": "Incorrect Answers",
+    "incorrectPlaceholder": "Incorrect answer",
+    "addQuestion": "Add Question",
+    "saveQuiz": "Save Quiz",
+    "delete": "Delete",
+    "saved": "Quiz saved! Share link copied.",
+    "titleRequired": "Please enter a quiz title",
+    "questionRequired": "Please add at least one question"
+  },
+  "myQuizzes": {
+    "title": "My Quizzes",
+    "subtitle": "Manage your custom quizzes",
+    "back": "Back",
+    "noQuizzes": "No custom quizzes yet",
+    "createNew": "Create New Quiz",
+    "questions": "questions",
+    "createdAt": "Created on",
+    "copyLink": "Copy Link",
+    "openQuiz": "Open Quiz",
+    "delete": "Delete",
+    "deleteConfirm": "Are you sure you want to delete this quiz?",
+    "linkCopied": "Link copied!"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "tryAgain": "Try Again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close"
+  }
+}
+
+
